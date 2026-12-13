@@ -9,10 +9,10 @@ Designed by Nour Eldin Salah — a sadaqah jariyah for his parents, may God forg
 
 ## العب / Play
 
-▶️ **العب مباشرة في المتصفح / Play in the browser:** https://nourmarzouka.github.io/snow-fort-game/
-🎮 **كل الألعاب / All the games:** https://nourmarzouka.github.io/kids-learning-games/
+▶️ **العب مباشرة في المتصفح / Play in the browser:** https://marzouka-kids.github.io/snow-fort-game/
+🎮 **كل الألعاب / All the games:** https://marzouka-kids.github.io/kids-learning-games/
 
-⬇️ **تحميل للعب بدون إنترنت / Download for offline play:** https://nourmarzouka.github.io/snow-fort-game/portable/SnowFort.html
+⬇️ **تحميل للعب بدون إنترنت / Download for offline play:** https://marzouka-kids.github.io/snow-fort-game/portable/SnowFort.html
 
 بدون إنترنت: افتح الملف [`portable/SnowFort.html`](portable/SnowFort.html) في أي متصفح.
 Offline: open [`portable/SnowFort.html`](portable/SnowFort.html) in any browser.
@@ -65,9 +65,9 @@ Offline: open [`portable/SnowFort.html`](portable/SnowFort.html) in any browser.
 
 ## ⚠️ تنبيه وإخلاء مسؤولية / Disclaimer
 
-صُمّمت هذه اللعبة بعناية، لكنها قد تحتوي على أخطاء في النطق أو الكتابة أو المحتوى، فالأصوات مولّدة بالحاسوب. إن وجدتم خطأً فأخبرونا لنصلحه عبر [GitHub Issues](https://github.com/NourMarzouka/snow-fort-game/issues). تُقدَّم اللعبة كما هي، دون أي ضمان، والمصمّم غير مسؤول عن طريقة استخدامها ولا عن أي عواقب أو أضرار تنتج عن استخدامها. يُستحسن أن يلعب الأطفال تحت إشراف الأهل، وألّا تكون اللعبة بديلًا عن المعلّم.
+صُمّمت هذه اللعبة بعناية، لكنها قد تحتوي على أخطاء في النطق أو الكتابة أو المحتوى، فالأصوات مولّدة بالحاسوب. إن وجدتم خطأً فأخبرونا لنصلحه عبر [GitHub Issues](https://github.com/Marzouka-kids/snow-fort-game/issues). تُقدَّم اللعبة كما هي، دون أي ضمان، والمصمّم غير مسؤول عن طريقة استخدامها ولا عن أي عواقب أو أضرار تنتج عن استخدامها. يُستحسن أن يلعب الأطفال تحت إشراف الأهل، وألّا تكون اللعبة بديلًا عن المعلّم.
 
-This game was made with care, but it may contain mistakes in pronunciation, spelling or content; the voices are computer-generated. If you find a mistake, please tell us through [GitHub Issues](https://github.com/NourMarzouka/snow-fort-game/issues) so we can fix it. The game is provided as is, without any warranty, and the designer is not responsible for how it is used or for any consequences or harm resulting from its use. Children should play under parental supervision, and the game is not a replacement for a teacher.
+This game was made with care, but it may contain mistakes in pronunciation, spelling or content; the voices are computer-generated. If you find a mistake, please tell us through [GitHub Issues](https://github.com/Marzouka-kids/snow-fort-game/issues) so we can fix it. The game is provided as is, without any warranty, and the designer is not responsible for how it is used or for any consequences or harm resulting from its use. Children should play under parental supervision, and the game is not a replacement for a teacher.
 
 ## للمطوّرين / For developers
 
